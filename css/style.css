@@ -230,3 +230,12 @@ body:has(.cbar.gcm) .w{padding-bottom:120px}
 .b.ella{background:color-mix(in srgb,var(--g) 9%,var(--card));border-color:color-mix(in srgb,var(--g) 40%,var(--bd))}
 .b.ella .sn{color:var(--g);opacity:1}
 .b.ella.pense span{font-style:italic;opacity:.75}
+
+/* ----- notification toast (16-notif-toast.js) ----- */
+#ntoast{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translate(-50%,-150%);width:calc(100% - 24px);max-width:420px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:18px;box-shadow:0 8px 28px rgba(0,0,0,.22);z-index:10001;cursor:pointer;transition:transform .25s ease}
+#ntoast.on{transform:translate(-50%,0)}
+#ntoast .av{flex:none}
+#ntoast .nt-m{flex:1;min-width:0;display:flex;flex-direction:column}
+#ntoast .nt-m b{font-size:14px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ntoast .nt-m span{font-size:13px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ntoast .nt-x{flex:none;display:grid;place-items:center;width:28px;height:28px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:var(--mu);font-size:14px}
